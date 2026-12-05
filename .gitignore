@@ -1,0 +1,11 @@
+*.fits
+.ipynb_checkpoints/
+.env
+.env.*
+__pycache__/
+.DS_Store
+Thumbs.db
+.venv/
+venv/
+.DS_Store
+._*
