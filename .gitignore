@@ -1,11 +1,19 @@
+# Large astronomy files and generated artifacts
 *.fits
-.ipynb_checkpoints/
-.env
-.env.*
+scaler.joblib
+
+# Python
 __pycache__/
-.DS_Store
-Thumbs.db
+*.py[cod]
 .venv/
 venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment and OS files
+.env
+.env.*
 .DS_Store
+Thumbs.db
 ._*
